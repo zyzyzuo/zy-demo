@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>cubtek_radar_adapter</name>
+  <version>0.1.0</version>
+  <description>Radar driver for Autoware.universe</description>
+  
+  <maintainer email="your-email@example.com">Your Name</maintainer>
+  <license>Apache License 2.0</license>
+  
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  
+  <depend>autoware_sensing_msgs</depend>
+  <depend>rclcpp</depend>
+  <depend>geometry_msgs</depend>
+  <depend>visualization_msgs</depend>
+  <depend>tf2_ros</depend>
+  <depend>tf2_geometry_msgs</depend>
+  <depend>cubtek_can_msgs</depend>
+
+  
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

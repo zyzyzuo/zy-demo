@@ -1,0 +1,5 @@
+[0.000000] (-) TimerEvent: {}
+[0.000503] (-) JobUnselected: {'identifier': 'cubtek_can'}
+[0.000573] (-) JobUnselected: {'identifier': 'cubtek_can_msgs'}
+[0.000616] (-) JobUnselected: {'identifier': 'cubtek_radar_adapter'}
+[0.000656] (-) EventReactorShutdown: {}
